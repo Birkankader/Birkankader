@@ -32,6 +32,14 @@ I build software for complex workflows, from geospatial visualization and deskto
 | Developer tooling | Agent runtimes · MCP · IDE integrations · Workflow automation |
 | Creative technology | Animation pipelines · AI-assisted production |
 
+## Public activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
+  <img src="assets/activity-light.svg" alt="Public GitHub events during the last 30 complete UTC days" width="100%">
+</picture>
+
 ---
 
 <sub>Based in Ankara, Türkiye · <a href="https://birkankader.com">birkankader.com</a></sub>
