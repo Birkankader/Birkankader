@@ -11,6 +11,7 @@ start = end - dt.timedelta(days=30)
 counts = {start + dt.timedelta(days=i): 0 for i in range(30)}
 token = os.environ.get('CONTRIBUTIONS_TOKEN', '').strip()
 if token:
+    print('Using authenticated contribution calendar (aggregate counts only).')
     query = """query($from: DateTime!, $to: DateTime!) {
       viewer {
         login
@@ -40,6 +41,7 @@ if token:
     unit = 'contributions'
     footnote = 'Public + accessible private contribution counts only'
 else:
+    print('CONTRIBUTIONS_TOKEN is not available; using public events.')
     seen = set()
     partial = False
     for page in range(1, 4):
