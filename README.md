@@ -32,12 +32,12 @@ I build software for complex workflows, from geospatial visualization and deskto
 | Developer tooling | Agent runtimes · MCP · IDE integrations · Workflow automation |
 | Creative technology | Animation pipelines · AI-assisted production |
 
-## Public activity
+## GitHub activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
-  <img src="assets/activity-light.svg" alt="Public GitHub events during the last 30 complete UTC days" width="100%">
+  <img src="assets/activity-light.svg" alt="GitHub activity during the last 30 complete UTC days" width="100%">
 </picture>
 
 ---
